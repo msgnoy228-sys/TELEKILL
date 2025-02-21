@@ -1,4 +1,6 @@
 # TELEKILL - Инструмент для отправки жалоб в Telegram
+# Актуальный скрипт - 50$, 
+# [Связаться](https://t.me/wqens)
 ## ПАРОЛЬ - 44
 
 ![Telegram](https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram)
@@ -46,10 +48,6 @@
 **wqwda44**
 
 For donate: (USDT TRC-20) TQnq1BK69FGFT2VBMPQ2Hot1ZT9vnyHKPh
-
-
-My telegram channel: [wqwda44](https://t.me/tryhackme2)
-
 
 ## Поддержка
 
