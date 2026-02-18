@@ -1,6 +1,6 @@
 # TELEKILL - Инструмент для отправки жалоб в Telegram
 , 
-# [Связаться](https://t.me/wqens)
+# [Связаться](https://t.me/bz444w)
 ## ПАРОЛЬ - 44
 
 ![Telegram](https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram)
